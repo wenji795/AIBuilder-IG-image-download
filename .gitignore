@@ -1,0 +1,35 @@
+# 下载的图片
+downloaded_images/
+images/
+*.jpg
+*.jpeg
+*.png
+*.webp
+
+# URL 文件（可能包含敏感信息）
+urls.txt
+
+# HAR 文件
+*.har
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+env/
+venv/
+.venv/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db
+

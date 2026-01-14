@@ -1,0 +1,7 @@
+# Instagram 图片 URL 示例文件
+# 每行一个 URL，以 # 开头的行是注释，会被忽略
+# 
+# 示例格式：
+# https://scontent-xxx.cdninstagram.com/v/t51.2885-15/xxx.jpg
+# https://scontent-xxx.cdninstagram.com/v/t51.2885-15/yyy.jpg
+
